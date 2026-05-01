@@ -6,7 +6,7 @@
 
 ## Projects
 
-### 2D Game Engine
+### [2D Game Engine](https://github.com/rrajvardhan/SH-T)
 *C++, SDL*
 
 - Developed a modular 2D game engine with a custom ECS (Entity-Component-System) architecture.
@@ -15,20 +15,20 @@
 - Integrated Lua scripting (via Sol2) for hot-reloadable entity behaviors and runtime game logic.
 - Built JSON-based scene/entity serialization for persistence and hot-reload of game state.
 
-### Tafel (Whiteboard Application)
+### [Tafel (Whiteboard Application)](https://github.com/rrajvardhan/tafel)
 *C++, Qt*
 
 - Built a native desktop whiteboard app in C++/Qt Widgets with real-time freehand canvas drawing.
 - Implemented brush, stroke, color, and eraser tools with custom paint/render logic.
 
-### Encrypted File Sharing
+### [Encrypted File Sharing](https://github.com/rrajvardhan/bunkr)
 *Go, Bubble Tea*
 
 - Developed a Go-based file sharing tool with a Bubble Tea TUI for intuitive host/client workflows.
 - Implemented separate host and client modes: hosts upload and serve encrypted files, clients authenticate and download with automatic decryption.
 - Implemented password-protected encryption with key derivation for secure file transmission over LAN.
 
-### Kaiwa
+### [Kaiwa](https://github.com/rrajvardhan/Kaiwa)
 *MongoDB, Express, React, Node*
 
 - Developed a real-time chat application with user authentication, messaging, and persistent conversation history.
