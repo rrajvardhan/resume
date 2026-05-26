@@ -21,6 +21,13 @@
 - Built a native desktop whiteboard app in C++/Qt Widgets with real-time freehand canvas drawing.
 - Implemented brush, stroke, color, and eraser tools with custom paint/render logic.
 
+### [Styra](https://github.com/rrajvardhan/styra)
+C++, Qt, libmpv
+
+- Built a Wayland-native video wallpaper application using Qt and libmpv.
+- Implemented system tray integration for background control with a minimal desktop-friendly UI.
+- Supports looping video playback rendered directly to the desktop layer via Wayland compositor protocols.
+
 ### [Encrypted File Sharing](https://github.com/rrajvardhan/bunkr)
 *Go, Bubble Tea*
 
